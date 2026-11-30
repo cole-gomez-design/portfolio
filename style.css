@@ -415,6 +415,12 @@ body.dark-mode #menu .nav-link:hover {
     }
 }
 
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
 
 /* ==================================================
    Education and Interests
