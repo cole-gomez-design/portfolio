@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Description of mobile app development for the mobile appportfolio project page." />
+    <title>Mobile App | Cole Gomez</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" type="text/css" />
+    <link href="../style.css" rel="stylesheet" type="text/css" media="screen" />
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div id="wrapper">
+        <nav id="menu-wrapper" aria-label="Main navigation">
+            <div id="menu" class="container">
+                <div id="site-brand">
+                    <a href="../index.html">Home</a>
+                </div>
+
+                <div id="nav-controls">
+                    <ul id="primary-navigation">
+                        <!-- <li>
+                            <a class="nav-link" href="../index.html">Home</a>
+                        </li> -->
+
+                        <li class="nav-item has-dropdown">
+                            <div class="nav-link-group">
+                                <a class="nav-link" href="../professional-work.html">Professional Work</a>
+                                <button class="dropdown-toggle" type="button"
+                                    aria-label="Show Professional Work project links"
+                                    data-menu-label="Professional Work project links"
+                                    aria-expanded="false" aria-controls="professional-work-menu">
+                                    <span class="dropdown-chevron" aria-hidden="true"></span>
+                                </button>
+                            </div>
+                            <ul class="dropdown-menu" id="professional-work-menu" hidden="hidden">
+                                <li><a href="qpsi-website.html">QPSi Website</a></li>
+                                <li><a href="qpsi-knowledgebase.html">QPSi Knowledgebase</a></li>
+                                <li><a href="uf-office-of-real-estate.html">UF Office of Real Estate</a></li>
+                                <li><a href="conneqtor-qms.html">ConneQtor QMS</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item has-dropdown">
+                            <div class="nav-link-group">
+                                <a class="nav-link" href="../academic-projects.html">Academic Projects</a>
+                                <button class="dropdown-toggle" type="button"
+                                    aria-label="Show Academic Projects project links"
+                                    data-menu-label="Academic Projects project links"
+                                    aria-expanded="false" aria-controls="academic-projects-menu">
+                                    <span class="dropdown-chevron" aria-hidden="true"></span>
+                                </button>
+                            </div>
+                            <ul class="dropdown-menu" id="academic-projects-menu" hidden="hidden">
+                                <li><a href="crafting-visuals.html" >Crafting Visuals</a></li>
+                                <li><a href="website-accessibility-quiz.html">Website Accessibility Quiz</a></li>
+                                <li><a href="pour-drag-and-drop.html">POUR Drag-and-Drop Activity</a></li>
+                                <li><a href="e-portfolio-template.html">E-Portfolio Template</a></li>
+                                <li><a href="educational-video.html">Educational Video</a></li>
+                                <li><a href="digital-animation.html">Digital Animation</a></li>
+                                <li><a href="projects/screencast.html">Screencast</a></li>
+                                <li><a href="projects/mobile-app.html" aria-current="page">Mobile App</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <button id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+                        <span aria-hidden="true">☾</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <main id="main-content" class="project-page block-template-page" tabindex="-1">
+            <nav class="project-breadcrumbs" aria-label="Breadcrumb">
+                <a href="../index.html">Home</a>
+                <span aria-hidden="true">/</span>
+                <a href="../academic-projects.html">Academic Projects</a>
+                <span aria-hidden="true">/</span>
+                <span aria-current="page">Mobile App</span>
+            </nav>
+
+            <header class="block-template-intro">
+                <p class="project-category">Academic Project · Mobile App Development</p>
+                <h1>Mobile App</h1>
+                <p>For this optional extra-credit project, I used MIT App Inventor to develop a mobile translation app. Starting with a beginner tutorial for translating English to Spanish, I explored the software's functionality and settings to customize the app for English-to-Japanese translation.</p>
+            </header>
+
+            <div class="block-template-sections">
+                <!-- BASIC BLOCK: white panel, underlined heading, and paragraph. -->
+                <!-- <section class="content-block basic-block" aria-labelledby="basic-block-title">
+                    <h2 class="has-title-underline" id="basic-block-title">Basic Block</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod, sem at posuere facilisis, justo lectus posuere neque, vitae blandit mi nibh at erat.</p>
+                </section> -->
+
+                <!-- FLIPFLOP: image one-third; text two-thirds. -->
+                <section class="content-block flipflop-left flipflop-text-wide" aria-labelledby="flipflop-title">
+                    <figure class="flipflop-left-media">
+                        <img src="../images/mobile-app-screen.PNG"
+                            alt="A smartphone displaying a blue header with the text 'English to Japanese Translator' and a white patterned background with a text input field, a 'Translate' button, and a text output field."
+                            loading="lazy" />
+                        <!-- <figcaption>Image caption.</figcaption> -->
+                    </figure>
+
+
+
+
+                    <div class="flipflop-left-copy">
+                        <h2 class="has-title-underline" id="flipflop-title">Development</h2>
+                        <p>I began by following the <a class="content-link" href="https://appinventor.mit.edu/">MIT App Inventor</a> English-to-Spanish translation app development tutorial, then adapted the app to translate English to Japanese. I also made basic design edits, including changes to the background, fonts, alignment, and text sizes. Although I wasn't able to make as many visual customizations as I would have liked, I was able to explore the App Inventor interface and learn how its components and settings work together.</p>
+                        <a class="content-button" href="../files/english-to-japanese.apk">Download the .apk file</a>
+                    </div>
+                </section>
+
+                <section class="content-block hyperlink-block" aria-labelledby="hyperlink-block-title">
+                    <h2 class="has-title-underline" id="hyperlink-block-title">Reflection and Next Steps</h2>
+                    <p>Overall, MIT App Inventor was relatively easy to use, largely because of the quality of its tutorials. The translation tutorial provided specific, step-by-step instructional video clips that were extremely useful for identifying which options to use. Once I understood the basic functionality, it became much easier to customize my own version.</p>
+                    <p>My next step would be to continue exploring App Inventor's functionality and mechanics, particularly how to incorporate multiple screens and give users the option to choose which languages to translate to and from. Beyond that, I would like to explore other development tools that provide more direct control over HTML and CSS, allowing me to fine-tune the appearance and user experience of mobile apps.</p>
+                </section>
+
+              
+            </div>
+
+            <nav class="project-navigation" aria-label="Project navigation">
+                <a href="../academic-projects.html">Back to Academic Projects</a>
+            </nav>
+        </main>
+
+    </div>
+
+    <footer id="footer">
+        <!-- START FOOTER -->
+        <p>&copy; 2026 Cole Gomez. All rights reserved.</p>
+        <a href="#main-content">Back to top</a>
+        <!-- END FOOTER -->
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
